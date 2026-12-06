@@ -1,5 +1,5 @@
 # ism2411-lab15
 
-Name: Trenton Shipe
+By Trenton Shipe
 
 Run Command: python3 aggregate.py
